@@ -29,12 +29,12 @@
       },
       "signatures": {
         "CAPTURE": {
-          "signature": "QmxhYmxhIGJsYWNrIHNoZWVwLiBEbyB5b3UgaGF2ZSBhbnkgd29vZHM/IFllcywgc2lyISBZZXMsIHNpciE=",
-          "publicKey": "VGhpcyBpcyBub3QgYSByZWFsIGxpZmUhIFNvbWVib2R5LCBnaXZlIG1lIHRpY2tldHMhIEkgbmVlZCB0aWNrZXRzIQ=="
+          "signature": "93ae7d494fad0fb30cbf3ae746a39c4bc7a0f8bbf87fbb587a3f3c01f3c5ce20",
+          "publicKey": "1a62fe46d4419759c7038e56b71ffb2b695ec62791a66e6fed280ee2579f5e373d617d7c58f27b7fe23271889e26e23bae5ea520e9c806ea2855214b1d57d536"
         },
         "INFO_SNAPSHOT": {
-          "signature": "UmVhbGx5PyBUaGlzIGlzIHdoYXQgeW91IHdhbnQ/IEkgZG8gbm90IGtub3cgd2hhdCBhcmUgeW91IHRhbGtpbmcgYWJvdXQu",
-          "publicKey": "VGhhcyBpcyBub3QgYSByZWFsIGxpZmUhIEV2ZXJ5Ym9keSwgZ2l2ZSBtZSB0aWNrZXRzISBJIG5lZWQgdGlja2V0cyE="
+          "signature": "141f1b129417b6916df26495c423731f46580d0edd261c28f30e6256a11cd167",
+          "publicKey": "5501c18665070005d71f8cd1766ff3cea5a18572ac55c76a558bd848ccb6abbff207afffa890cd0979def351538d4240b11a0c53769ef06972f385e73168a9bb"
         }
       }
     }
@@ -83,14 +83,8 @@
       "type": "object",
       "required": ["signature", "publicKey"],
       "properties": {
-        "signature": {
-          "type": "string",
-          "contentEncoding": "base64"
-        },
-        "publicKey": {
-          "type": "string",
-          "contentEncoding": "base64"
-        }
+        "signature": { "type": "string" },
+        "publicKey": { "type": "string" }
       },
       "additionalProperties": false
     }
