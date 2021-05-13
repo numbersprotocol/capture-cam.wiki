@@ -1,5 +1,3 @@
-# Capture Lite
-
 ## Environment
 
 - Node 14+
